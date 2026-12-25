@@ -141,6 +141,12 @@ program never writes to video memory while the screen is on.
 - A square of 8 x 8 points has one palette: around monsters and objects some points of the wall or of the
   floor have the wrong colour.
 
+## Contact
+
+- Bugs, questions and ideas: [open an issue](https://github.com/InfinityFactory/ndoom/issues/new/choose).
+- Security problems: see [SECURITY.md](SECURITY.md).
+- This and the other projects of Infinity Factory: [infinityfactory.dev](https://infinityfactory.dev).
+
 ## License
 
 Copyright (c) 2026 Infinity Factory.
