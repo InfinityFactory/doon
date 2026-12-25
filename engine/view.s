@@ -2004,9 +2004,9 @@ sky: ldx cx
  lda angl
  ror
  sta t0_
- lda SKYX,x
- sec
- sbc t0_
+ lda SKYX,x      ; the sky turns with the world: the angle is added
+ clc
+ adc t0_
  and #127
  clc
  adc tsl+SKYT
