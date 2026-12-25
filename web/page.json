@@ -1,0 +1,11 @@
+{
+ "title": "NDooM",
+ "version": "1.0.0",
+ "help": "Click the game. Arrow keys walk and turn, F (or Enter) fires, C changes weapon and 2 to 7 choose one, K gives you all the weapons, Space opens doors and presses switches, Shift + left/right to sidestep. The monsters wake up, chase you and shoot back: step aside from the balls of fire. Barrels blow up: keep away. Dead? Space starts the level over. On a controller: START fires, A + B changes weapon, SELECT + START gives them all. Q: speed of the processor. Real NES, overclocked NES x2, then x8, x16 and x32, which only an emulator can do: from x16 on it is playable.",
+ "source": "https://github.com/InfinityFactory/ndoom",
+ "notice": [
+  "NDooM. Copyright (c) 2026 Infinity Factory. Code: GNU GPL, version 3 only, without any warranty.",
+  "This page was built from a copy of DOOM: it is for the owner of that copy alone. Do not share it."
+ ],
+ "footer": "Built from your own copy of DOOM, for you alone: do not share. DOOM is a trademark of id Software LLC. NES is a trademark of Nintendo. Not affiliated with or endorsed by either of them. Code under the GNU GPL 3. Emulator: jsnes, © Ben Firshman, Apache License 2.0."
+}

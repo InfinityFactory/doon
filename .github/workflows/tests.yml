@@ -1,0 +1,26 @@
+name: tests
+
+on:
+  push:
+  pull_request:
+
+# The tests only read the code: no write access for the token.
+permissions:
+  contents: read
+
+# The game cannot be built here, because the build needs a copy of DOOM.
+jobs:
+  sources:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: No file of the game in the repository
+        run: sh test/clean.sh
+      - name: Python and JavaScript can be read
+        run: |
+          python3 -m compileall -q tools test
+          for f in engine/*.mjs test/*.mjs; do node --check "$f"; done
+      - name: Without a WAD the build says what to do
+        run: |
+          if make > out.txt 2>&1; then exit 1; fi
+          grep "put your own DOOM.WAD" out.txt

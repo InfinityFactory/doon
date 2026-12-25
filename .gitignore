@@ -1,0 +1,10 @@
+build/
+.venv/
+__pycache__/
+.DS_Store
+# the player's copy of the game, and everything built from it: never in git
+data/
+dist/
+*.WAD
+*.wad
+*.nes
