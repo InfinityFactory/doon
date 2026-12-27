@@ -1,4 +1,4 @@
-; NDooM - lives of the monsters and the barrels: hurt by shots and blasts, they go through the pictures of DOOM with its times. In the bank of the weapon and with
+; DooN - lives of the monsters and the barrels: hurt by shots and blasts, they go through the pictures of DOOM with its times. In the bank of the weapon and with
 ; its RAM, run by it 35 times a second. The rest of the engine learns of it before each image, from events.s. Tables from tools/things.py
 ; Copyright (c) 2026 Infinity Factory. SPDX-License-Identifier: GPL-3.0-only. More in LICENSING.md
 lx=$60F0

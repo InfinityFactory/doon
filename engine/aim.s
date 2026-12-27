@@ -1,4 +1,4 @@
-; NDooM - what a shot would meet. After view.s: its tables come first in this bank
+; DooN - what a shot would meet. After view.s: its tables come first in this bank
 ; Copyright (c) 2026 Infinity Factory. SPDX-License-Identifier: GPL-3.0-only. More in LICENSING.md
 .segment "COLS"
 .assert <LT=0,error

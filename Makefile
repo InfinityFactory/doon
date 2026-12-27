@@ -4,7 +4,7 @@ PY ?= python3
 NODE ?= node
 WAD = $(firstword $(wildcard data/DOOM.WAD data/DOOM1.WAD))
 
-all: dist/ndoom.html
+all: dist/doon.html
 
 ifeq ($(WAD),)
 build/data.stamp:
@@ -20,13 +20,13 @@ build/data.stamp: $(WAD) $(wildcard tools/*.py)
 	touch $@
 endif
 
-build/ndoom.nes: build/data.stamp $(wildcard engine/*.s engine/*.inc) engine/ndoom.cfg
-	ca65 -g engine/main.s -I build -I engine --bin-include-dir build -o build/ndoom.o
-	ld65 -C engine/ndoom.cfg build/ndoom.o -o $@ -Ln build/ndoom.lbl -m build/ndoom.map
+build/doon.nes: build/data.stamp $(wildcard engine/*.s engine/*.inc) engine/doon.cfg
+	ca65 -g engine/main.s -I build -I engine --bin-include-dir build -o build/doon.o
+	ld65 -C engine/doon.cfg build/doon.o -o $@ -Ln build/doon.lbl -m build/doon.map
 
-dist/ndoom.html: build/ndoom.nes engine/emulator.mjs web/template.html web/page.json web/vendor/jsnes.min.js tools/page.py tools/build_page.py
+dist/doon.html: build/doon.nes engine/emulator.mjs web/template.html web/page.json web/vendor/jsnes.min.js tools/page.py tools/build_page.py
 	mkdir -p dist
-	cp build/ndoom.nes dist/ndoom.nes
+	cp build/doon.nes dist/doon.nes
 	$(PY) tools/page.py $@
 
 # a bot walks from the start to the exit, in four stretches (make -j4 test runs them together);
@@ -34,8 +34,8 @@ dist/ndoom.html: build/ndoom.nes engine/emulator.mjs web/template.html web/page.
 LEGS = 0-4 4-8 8-12 12-16
 test: $(LEGS:%=walk-%)
 
-$(LEGS:%=walk-%): walk-%: dist/ndoom.html build/route.json
-	$(NODE) test/walk.mjs build/ndoom.nes build/route.json $(subst -, ,$*) build
+$(LEGS:%=walk-%): walk-%: dist/doon.html build/route.json
+	$(NODE) test/walk.mjs build/doon.nes build/route.json $(subst -, ,$*) build
 
 build/route.json: test/route.py build/data.stamp
 	$(PY) test/route.py $@

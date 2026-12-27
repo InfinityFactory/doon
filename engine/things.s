@@ -1,4 +1,4 @@
-; NDooM - monsters and objects: drawn for four columns, before the walls (so that their squares get their palettes) and put over them after. A bank of its own, at $C000
+; DooN - monsters and objects: drawn for four columns, before the walls (so that their squares get their palettes) and put over them after. A bank of its own, at $C000
 ; Copyright (c) 2026 Infinity Factory. SPDX-License-Identifier: GPL-3.0-only. More in LICENSING.md
 TOV: .incbin "thinglut.bin",0,512
 TNM: .incbin "thinglut.bin",512,512

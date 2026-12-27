@@ -1,4 +1,4 @@
-; NDooM - the program: screen, columns, player, doors. The view itself is in view.s.
+; DooN - the program: screen, columns, player, doors. The view itself is in view.s.
 ; The picture is 104 columns of 128 pixels, two wide, drawn into tiles in writable memory (MMC5 with 32K of CHR-RAM).
 ; $6000 RAM: bank 1 = tiles on their way to the screen (from $8000 then) and tables; bank 0 = the code that draws, one piece for each line;
 ; 2 and 3 (from $8000) = strips of the columns

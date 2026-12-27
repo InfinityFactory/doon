@@ -1,4 +1,4 @@
-; NDooM - what is seen from where the player stands: the tree of the map from near to far, each wall clipped and projected,
+; DooN - what is seen from where the player stands: the tree of the map from near to far, each wall clipped and projected,
 ; and for each of the 104 columns the strips to draw. Distances in quarters of a unit, 90 degrees of view.
 ; Copyright (c) 2026 Infinity Factory. SPDX-License-Identifier: GPL-3.0-only. More in LICENSING.md
 NX=$C000

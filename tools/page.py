@@ -1,8 +1,8 @@
 # The page: emulator and ROM, with what the emulator lacks, the speeds of the processor (Q), and the keys of the weapons: F fires (START), C changes weapon (A and B), K gives them all (SELECT and START), 2 to 7 take one of those the player has. usage: page.py <out.html>
 # Copyright (c) 2026 Infinity Factory. SPDX-License-Identifier: GPL-3.0-only. More in LICENSING.md
 import sys,re,subprocess
-out=sys.argv[1];subprocess.run([sys.executable,'tools/build_page.py','web/page.json','build/ndoom.nes',out],check=True)
-L={l.split()[2][1:]:int(l.split()[1],16) for l in open('build/ndoom.lbl')}
+out=sys.argv[1];subprocess.run([sys.executable,'tools/build_page.py','web/page.json','build/doon.nes',out],check=True)
+L={l.split()[2][1:]:int(l.split()[1],16) for l in open('build/doon.lbl')}
 t=open(out,encoding='utf-8').read();e=open('engine/emulator.mjs').read().replace('export ','')
 a=t.index('{const t=nes.ppu.palTable');b=t.index('\n',a)
 t=t[:a]+e+"patch(nes);const fast=turbo(nes,[[%d,%d],[%d,%d]],[%d,%d,%d]);"%tuple(L[k] for k in('send','fastend','irq','hidx','many','manye','extra'))+'''

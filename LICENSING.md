@@ -11,7 +11,7 @@ Copyright (c) 2026 Infinity Factory, except `web/vendor/`.
 
 ## The files you build
 
-The build reads your own copy of DOOM. `build/`, `dist/ndoom.nes` and `dist/ndoom.html` therefore
+The build reads your own copy of DOOM. `build/`, `dist/doon.nes` and `dist/doon.html` therefore
 contain its map, pictures, music and sounds, which belong to their owner. Nothing here gives you the
 right to share them: keep them for yourself.
 

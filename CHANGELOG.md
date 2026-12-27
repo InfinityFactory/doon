@@ -3,6 +3,14 @@
 All notable changes are listed here. Versions follow
 [Semantic Versioning](https://semver.org/).
 
+## 1.0.2 - 2026-12-27
+
+- NDooM is now **DooN**, short for DooNES. We rushed it out as a Christmas present under its development
+  name, which is too similar to nDoom, an excellent DOOM port for TI-Nspire calculators. We were supposed to
+  change it before release, and we forgot. Kids, don't rush your releases. Thanks to @masterdemos32 on
+  YouTube for suggesting the name.
+- The game is the same. The files you build are now `doon.nes` and `doon.html`.
+
 ## 1.0.1 - 2026-12-25
 
 - The sky turned the wrong way: now it moves together with the rest of the world. Thanks to

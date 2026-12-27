@@ -4,7 +4,7 @@ Thanks for your interest! Bug reports and ideas are welcome.
 
 ## Pull requests and patches
 
-NDooM does not accept contributions of code: pull requests are closed without being merged, and patches
+DooN does not accept contributions of code: pull requests are closed without being merged, and patches
 or diffs pasted into an issue are not applied, copied or used as a starting point. Every change is made
 from scratch by the maintainer. This keeps the copyright in one hand.
 
@@ -16,9 +16,9 @@ You are free to change the program in a copy of your own, under the GPL and with
 
 ## Reporting a bug
 
-Open an [issue](https://github.com/InfinityFactory/ndoom/issues/new/choose) with:
+Open an [issue](https://github.com/InfinityFactory/doon/issues/new/choose) with:
 
-- the version of NDooM, and which WAD you used (`DOOM.WAD` or `DOOM1.WAD`, and its version);
+- the version of DooN, and which WAD you used (`DOOM.WAD` or `DOOM1.WAD`, and its version);
 - whether you play the web page or the ROM;
 - the browser, or the emulator and its version, or the console and cartridge;
 - where in the level, what happened, and what you expected.

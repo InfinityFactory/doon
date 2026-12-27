@@ -1,4 +1,4 @@
-; NDooM - doors and lifts on their way. In the bank of the view; run by walk.s
+; DooN - doors and lifts on their way. In the bank of the view; run by walk.s
 ; Copyright (c) 2026 Infinity Factory. SPDX-License-Identifier: GPL-3.0-only. More in LICENSING.md
 movers: lda ticks
  lsr

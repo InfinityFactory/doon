@@ -120,7 +120,7 @@ def lives(L,NP,NS,start,OUT):
   c=by('mdrop',[next((i for i,p in enumerate(L[:NP]) if p[3]==DROP.get(q[3]) and p[:2]==q[:2]),255) for q in A])
   for a,v in(('mbx',[q[0]-CELL*CELLS//2 for q in A]),('mby',[q[1]-CELL*CELLS//2 for q in A]),('mbb',[0x8000+num(q)*CELLS**2 for q in A])): c+=by(a+'l',v)+by(a+'h',[x>>8 for x in v])
   open(OUT+'lifec.inc','w').write(c);print(len(st),'states;',n,'things can be hit; blasts on each other',[h for h in hit if h])
-NBANK=15                                                   # as in ndoom.cfg
+NBANK=15                                                   # as in doon.cfg
 if __name__=='__main__':
   OUT=sys.argv[1].rstrip('/')+'/';os.makedirs(OUT,exist_ok=True);pics=[];first={};banks=[bytearray() for _ in range(NBANK)];where={}
   for d,l in sorted(((pack(l),l) for k in MONSTERS+OBJECTS for l in lumps(k)),key=lambda q:-len(q[0])):   # the large ones first, each in the first bank with room

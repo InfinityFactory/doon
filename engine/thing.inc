@@ -1,4 +1,4 @@
-; NDooM - monsters and objects: where things are kept. Used by things.s and seen.s
+; DooN - monsters and objects: where things are kept. Used by things.s and seen.s
 ; Copyright (c) 2026 Infinity Factory. SPDX-License-Identifier: GPL-3.0-only. More in LICENSING.md
 THINGB=$80|74      ; pictures, 15 banks
 THTB=$80|90        ; tables of the pictures and of the level

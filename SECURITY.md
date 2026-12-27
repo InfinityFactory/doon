@@ -1,6 +1,6 @@
 # Security
 
-NDooM runs inside an emulator, needs no account and sends nothing over the network. A page that contacts
+DooN runs inside an emulator, needs no account and sends nothing over the network. A page that contacts
 a server, a tool in `tools/` that writes outside the project folder, or a WAD file made to run code
 during the build, would be a security issue.
 

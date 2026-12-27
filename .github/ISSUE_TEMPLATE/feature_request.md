@@ -1,6 +1,6 @@
 ---
 name: Feature request
-about: Suggest an idea for NDooM
+about: Suggest an idea for DooN
 labels: enhancement
 ---
 

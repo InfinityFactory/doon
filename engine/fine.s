@@ -1,4 +1,4 @@
-; NDooM - images with pixels one wide: the bytes of four columns fill the even pixels of a column of tiles, then the odd ones. Run by main.s
+; DooN - images with pixels one wide: the bytes of four columns fill the even pixels of a column of tiles, then the odd ones. Run by main.s
 ; Copyright (c) 2026 Infinity Factory. SPDX-License-Identifier: GPL-3.0-only. More in LICENSING.md
 flatf: .incbin "tilef.bin"       ; line 0-3 x plane 0-1, 256 each
 .macro PLACES             ; four places in the tile: 0, 4, 8, 12

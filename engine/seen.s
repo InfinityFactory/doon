@@ -1,4 +1,4 @@
-; NDooM - monsters and objects: which are in sight, how large, and between which lines. Run by view.s when a zone is reached, before its walls:
+; DooN - monsters and objects: which are in sight, how large, and between which lines. Run by view.s when a zone is reached, before its walls:
 ; what is open then is what the thing can be seen through. In the bank of the view
 ; Copyright (c) 2026 Infinity Factory. SPDX-License-Identifier: GPL-3.0-only. More in LICENSING.md
 FW=$C000           ; tables of things.py: pictures

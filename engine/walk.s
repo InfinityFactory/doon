@@ -1,4 +1,4 @@
-; NDooM - the player among the real lines of the map: walks, climbs steps up to 24, slides on walls, opens doors, calls lifts.
+; DooN - the player among the real lines of the map: walks, climbs steps up to 24, slides on walls, opens doors, calls lifts.
 ; Everything goes by time, not by images. Buttons: arrows walk and turn, B with left and right steps aside, A opens.
 ; Copyright (c) 2026 Infinity Factory. SPDX-License-Identifier: GPL-3.0-only. More in LICENSING.md
 ; held is filled from the last bit read: 0 right, 1 left, 2 down, 3 up, 4 start, 5 select, 6 B, 7 A

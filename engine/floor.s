@@ -1,4 +1,4 @@
-; NDooM - a strip of floor with its picture. In RAM with the code that draws: it writes its own numbers. Used by main.s
+; DooN - a strip of floor with its picture. In RAM with the code that draws: it writes its own numbers. Used by main.s
 ; Copyright (c) 2026 Infinity Factory. SPDX-License-Identifier: GPL-3.0-only. More in LICENSING.md
 ; strip rp, lines s0_ to s9_, ph = 4 * column -> carry set: all drawn. Clear: the lines from s0_ to s9_, too far away, are left
 .macro PUTALL n

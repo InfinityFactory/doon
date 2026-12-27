@@ -13,7 +13,7 @@ labels: bug
 **Steps to reproduce** (where in the level, buttons held)
 
 **Environment**
-- Version of NDooM (at the bottom of the web page):
+- Version of DooN (at the bottom of the web page):
 - WAD (DOOM.WAD or DOOM1.WAD) and its version:
 - Web page or ROM, and speed of the processor:
 - Browser, or emulator and its version, or console and cartridge:

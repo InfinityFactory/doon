@@ -1,4 +1,4 @@
-; NDooM - what the monsters do: they sleep, see or hear the player, walk after them among the real lines, shoot, throw fire. With the rules and the times of DOOM.
+; DooN - what the monsters do: they sleep, see or hear the player, walk after them among the real lines, shoot, throw fire. With the rules and the times of DOOM.
 ; In a bank of its own at $A000, in place of the map tables; run by main.s after the player, once for each image, for the tics gone by (no more than MOST).
 ; Pain and death belong to life.s, run by the interrupt: a monster with a picture from there is left alone. Where things are kept: thing.inc
 ; Copyright (c) 2026 Infinity Factory. SPDX-License-Identifier: GPL-3.0-only. More in LICENSING.md

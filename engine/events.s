@@ -1,4 +1,4 @@
-; NDooM - what happened since the last image: the pictures of those that were hurt, what the dead leave, the blasts on the player. In the fixed bank
+; DooN - what happened since the last image: the pictures of those that were hurt, what the dead leave, the blasts on the player. In the fixed bank
 ; Copyright (c) 2026 Infinity Factory. SPDX-License-Identifier: GPL-3.0-only. More in LICENSING.md
 .pushseg
 .segment "BLAST"

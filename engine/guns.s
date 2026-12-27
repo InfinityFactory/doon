@@ -1,4 +1,4 @@
-; NDooM - the weapon in the hand: from the pistol to the BFG, with the times and the rules of DOOM. `gun` runs once a frame from the interrupt,
+; DooN - the weapon in the hand: from the pistol to the BFG, with the times and the rules of DOOM. `gun` runs once a frame from the interrupt,
 ; so that it does not wait for the images; what it keeps is in a RAM bank of its own. START fires, A and B together change weapon, START with SELECT held
 ; gives all of them (IDKFA). What rockets, plasma and BFG throw is only put in a list here: it flies in mind.s
 ; Copyright (c) 2026 Infinity Factory. SPDX-License-Identifier: GPL-3.0-only. More in LICENSING.md

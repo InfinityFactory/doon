@@ -1,4 +1,4 @@
-; NDooM - images with pixels one wide, the odd pixels: added to the tiles that have the even ones. A bank of its own; run by main.s
+; DooN - images with pixels one wide, the odd pixels: added to the tiles that have the even ones. A bank of its own; run by main.s
 ; Copyright (c) 2026 Infinity Factory. SPDX-License-Identifier: GPL-3.0-only. More in LICENSING.md
 flatg: .incbin "tilef.bin"
 down: .repeat 256,B            ; the second plane, for the odd pixels

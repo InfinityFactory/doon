@@ -1,9 +1,11 @@
-# NDooM
+# DooN
 
-The first level of DOOM (E1M1) on the NES: its real map, with slanted walls, floors and ceilings at
-their own heights, doors and lifts, the light of each room, monsters that wake up, chase and shoot,
-barrels, objects, six weapons, the status panel, music and sounds. It is a 6502 program in a 1 MB ROM,
-for the MMC5 mapper.
+DooN (short for DooNES) is a port of DOOM to the NES. It has the first level (E1M1): its real map, with
+slanted walls, floors and ceilings at their own heights, doors and lifts, the light of each room, monsters
+that wake up, chase and shoot, barrels, objects, six weapons, the status panel, music and sounds. It is a
+6502 program in a 1 MB ROM, for the MMC5 mapper.
+
+DooN was formerly called NDooM.
 
 The engine draws the view point by point. It is slow: with the processor of a real NES an image takes
 one to three seconds. An emulator can speed the processor up, and from 16 times on the game is playable.
@@ -30,9 +32,9 @@ make PY=.venv/bin/python
 
 It takes less than a minute and writes two files:
 
-- `dist/ndoom.html`: a single page with the ROM and the [jsnes](https://github.com/bfirsh/jsnes)
+- `dist/doon.html`: a single page with the ROM and the [jsnes](https://github.com/bfirsh/jsnes)
   emulator inside. Open it in a browser.
-- `dist/ndoom.nes`: the ROM, for other emulators: see [In FCEUX](#in-fceux).
+- `dist/doon.nes`: the ROM, for other emulators: see [In FCEUX](#in-fceux).
 
 The shareware `DOOM1.WAD` works too, but it has no plasma gun and no BFG: the game then has four
 weapons.
@@ -70,8 +72,8 @@ the game. Run them in the folder of the project, after the build:
 ```sh
 mkdir -p dist/fceux/cheats
 printf 'SDL.OverClockEnable = 1\nSDL.PostRenderScanlines = 16000\nSDL.NewPPU = 0\n' > dist/fceux/fceux.cfg
-printf '04f5:18:Speed\n' > dist/fceux/cheats/ndoom.cht
-fceux --config-dir dist/fceux dist/ndoom.nes
+printf '04f5:18:Speed\n' > dist/fceux/cheats/doon.cht
+fceux --config-dir dist/fceux dist/doon.nes
 ```
 
 On a Mac, `brew install fceux` gives the `fceux` command. If the screen stays black, close FCEUX and start
@@ -143,7 +145,7 @@ program never writes to video memory while the screen is on.
 
 ## Contact
 
-- Bugs, questions and ideas: [open an issue](https://github.com/InfinityFactory/ndoom/issues/new/choose).
+- Bugs, questions and ideas: [open an issue](https://github.com/InfinityFactory/doon/issues/new/choose).
 - Security problems: see [SECURITY.md](SECURITY.md).
 - This and the other projects of Infinity Factory: [infinityfactory.dev](https://infinityfactory.dev).
 
@@ -151,7 +153,7 @@ program never writes to video memory while the screen is on.
 
 Copyright (c) 2026 Infinity Factory.
 
-- **The code of NDooM** is free software under the [GNU General Public License, version 3 only](LICENSE).
+- **The code of DooN** is free software under the [GNU General Public License, version 3 only](LICENSE).
 - **jsnes**, the bundled emulator: [Apache License 2.0](web/vendor/jsnes-LICENSE).
 - **DOOM** is not covered by these licences and is not included. The files you build contain parts of it.
 
