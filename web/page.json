@@ -1,7 +1,7 @@
 {
  "title": "DooN",
- "version": "1.0.2",
- "help": "Click the game. Arrow keys walk and turn, F (or Enter) fires, C changes weapon and 2 to 7 choose one, K gives you all the weapons, Space opens doors and presses switches, Shift + left/right to sidestep. The monsters wake up, chase you and shoot back: step aside from the balls of fire. Barrels blow up: keep away. Dead? Space starts the level over. On a controller: START fires, A + B changes weapon, SELECT + START gives them all. Q: speed of the processor. Real NES, overclocked NES x2, then x8, x16 and x32, which only an emulator can do: from x16 on it is playable.",
+ "version": "1.0.3",
+ "help": "Click the game. Arrow keys walk and turn, F (or Enter) fires, C changes weapon and 2 to 7 choose one, K gives you all the weapons, Space opens doors and presses switches, Shift + left/right to sidestep. The monsters wake up, chase you and shoot back: step aside from the balls of fire. Barrels blow up: keep away. Dead? Space starts the level over. On a controller: A fires, SELECT changes weapon, START opens doors, presses switches and starts over, B + left/right sidesteps, SELECT + START gives all the weapons. Q: speed of the processor. Real NES, overclocked NES x2, then x8, x16 and x32, which only an emulator can do: from x16 on it is playable.",
  "source": "https://github.com/InfinityFactory/doon",
  "notice": [
   "DooN. Copyright (c) 2026 Infinity Factory. Code: GNU GPL, version 3 only, without any warranty.",

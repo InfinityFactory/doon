@@ -3,6 +3,13 @@
 All notable changes are listed here. Versions follow
 [Semantic Versioning](https://semver.org/).
 
+## 1.0.3 - 2026-12-27
+
+- New buttons on the controller: **A** fires, **Select** changes weapon, **Start** opens doors, presses
+  switches and starts over when dead. Before, Start fired, A + B changed weapon and A opened doors.
+- B + left/right still sidesteps, also while you fire, and Select + Start still gives all the weapons.
+- The keys of the web page do what they did before.
+
 ## 1.0.2 - 2026-12-27
 
 - NDooM is now **DooN**, short for DooNES. We rushed it out as a Christmas present under its development

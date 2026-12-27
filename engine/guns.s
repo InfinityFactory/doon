@@ -1,6 +1,6 @@
 ; DooN - the weapon in the hand: from the pistol to the BFG, with the times and the rules of DOOM. `gun` runs once a frame from the interrupt,
-; so that it does not wait for the images; what it keeps is in a RAM bank of its own. START fires, A and B together change weapon, START with SELECT held
-; gives all of them (IDKFA). What rockets, plasma and BFG throw is only put in a list here: it flies in mind.s
+; so that it does not wait for the images; what it keeps is in a RAM bank of its own. A fires, SELECT changes weapon when it is let go, START with SELECT
+; held gives all of them (IDKFA). What rockets, plasma and BFG throw is only put in a list here: it flies in mind.s
 ; Copyright (c) 2026 Infinity Factory. SPDX-License-Identifier: GPL-3.0-only. More in LICENSING.md
 GUNRAM=6           ; RAM bank, at $6000
 DOWN=64            ; lines the weapon goes down when it is changed, and how fast
@@ -17,12 +17,13 @@ gy=$6003           ; how far down the weapon is
 gpic=$6004         ; the picture in the sprites, and how far down
 gpy=$6005
 gnext=$6006        ; weapon to change to + 1
-gtrig=$6007        ; START is held since it was pressed to fire
+gtrig=$6007        ; A is held since it was pressed to fire
 gold=$6008         ; the buttons of the last frame
 gmore=$6009        ; not 0: one shot after the other, the pistol is not precise
 grn=$600A          ; random, 16 bits
 goff=$600C
 gt=$600D
+gsel=$600E         ; SELECT is held, and START has not been pressed with it
 shots=$6010        ; shots fired so far, bullets of the last one, and what each hit: a thing of the level, 255 a wall or nothing
 shotn=$6011
 shotat=$6012
@@ -104,26 +105,30 @@ gun: lda want
  sta gold
 @clear: lda #0
  sta want
-@on: lda pad        ; ---- the buttons: A and B together, the next weapon
- and #$c0
- cmp #$c0
- bne :+
- lda gold
- and #$c0
- cmp #$c0
- bne @change
-: lda gold          ; START fires, and with SELECT gives all the weapons
+@on: lda gold       ; ---- the buttons: Y = those that have just gone down
  eor #$ff
  and pad
- and #$10
- beq @held
- lda pad
- and #$20
- bne @all
+ tay
+ bpl :+            ; A fires
  lda #1
  sta gtrig
- bne @held
-@all: lda health
+: tya
+ and #$20
+ beq :+
+ sta gsel
+: lda pad           ; SELECT: the next weapon when it is let go, so that with START, which gives them all, it does not change it too
+ and #$20
+ bne :+
+ ldx gsel
+ beq @held
+ sta gsel
+ bne @change       ; always: X was not 0
+: tya
+ and #$10
+ beq @held
+@all: lda #0
+ sta gsel
+ lda health
  beq @held
  lda #HAVE
  sta owned
@@ -161,7 +166,7 @@ gun: lda want
  stx gnext
 @held: lda pad
  sta gold
- and #$10
+ and #$80
  bne :+
  sta gtrig
 : lda gac           ; ---- 35 tics in 60 frames

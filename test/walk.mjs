@@ -18,7 +18,7 @@ for(let i=A+1;i<=B;i++){const[x,y]=W[i];let tries=0,near=99;
     let t=Math.round(Math.atan2(y-py,x-px)*512/Math.PI)-ang();t=((t+512)&1023)-512;
     if(Math.abs(t)>8){press([t>0?6:7],Math.min(40,Math.max(1,Math.round(Math.abs(t)/5))));continue}
     press([4],Math.min(40,Math.max(1,Math.round(d/3))));const[qx,qy]=P();
-    if(Math.hypot(qx-px,qy-py)<Math.min(d,6)*.5){nes.buttonDown(1,0);for(let k=0;k<4;k++){nes.frame();fr++}nes.buttonUp(1,0);image();image();image();image()}}
+    if(Math.hypot(qx-px,qy-py)<Math.min(d,6)*.5){nes.buttonDown(1,3);for(let k=0;k<4;k++){nes.frame();fr++}nes.buttonUp(1,3);image();image();image();image()}}
   if(tries==26){bad++;console.log('STUCK leg',i,'to',x,y,'at',P().join(),'angle',ang(),'floor',s16('floorz'));break}}
 console.log('legs',A,'-',B,bad?'NO':'ok','at',P().join(),'floor',s16('floorz'),'frames',fr,'slowest image',most,'strips lost',lost,'late',st.late,st.exlate);
 const b=Buffer.alloc(184320);for(let i=0;i<61440;i++){b[i*3]=fb[i]&255;b[i*3+1]=fb[i]>>8&255;b[i*3+2]=fb[i]>>16&255}fs.writeFileSync(out+'/r'+A+'.ppm',Buffer.concat([Buffer.from('P6 256 240 255\n'),b]));

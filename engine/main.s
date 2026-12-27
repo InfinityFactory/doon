@@ -1745,14 +1745,13 @@ buttons:           ; how long each is held, for the next image
  rol pad
 .endrepeat
  ldy pside
- lda oldpad
+ lda pad           ; START with SELECT held gives the weapons (guns.s) and opens nothing: as if it was already down
+ and #$20
+ lsr
+ ora oldpad
  eor #$ff
  and pad
- bpl :+
- bit pad           ; A with B held changes weapon (guns.s): it opens nothing
- bvc :+
- and #$7f
-: ldx hidx,y
+ ldx hidx,y
  ora hits,x
  sta hits,x
  lda pad

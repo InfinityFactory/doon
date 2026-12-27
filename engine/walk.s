@@ -1,5 +1,5 @@
 ; DooN - the player among the real lines of the map: walks, climbs steps up to 24, slides on walls, opens doors, calls lifts.
-; Everything goes by time, not by images. Buttons: arrows walk and turn, B with left and right steps aside, A opens.
+; Everything goes by time, not by images. Buttons: arrows walk and turn, B with left and right steps aside, START opens.
 ; Copyright (c) 2026 Infinity Factory. SPDX-License-Identifier: GPL-3.0-only. More in LICENSING.md
 ; held is filled from the last bit read: 0 right, 1 left, 2 down, 3 up, 4 start, 5 select, 6 B, 7 A
 .code
@@ -31,8 +31,9 @@ player:
  sta hits,x
  lda health
  bne @alive
- bit hit           ; dead: A starts the level over
- bpl :+
+ lda hit           ; dead: START starts the level over
+ and #$10
+ beq :+
  jmp reset2
 : ldx #7
 : sta hh,x
@@ -183,7 +184,8 @@ player:
  MOV16 tfl,floorz
  ; ---- something to open?
  lda hit
- bpl @nouse
+ and #$10
+ beq @nouse
  lda #20         ; two looks, 20 and 40 ahead: from the wall one leans on to 56
  sta t6_
  jsr trial

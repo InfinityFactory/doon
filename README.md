@@ -45,9 +45,9 @@ weapons.
 |---|---|---|
 | Walk and turn | Arrow keys | D-pad |
 | Sidestep | Shift + left/right | B + left/right |
-| Fire | F or Enter | Start |
-| Open doors, press switches, start over when dead | Space | A |
-| Next weapon | C | A + B |
+| Fire | F or Enter | A |
+| Open doors, press switches, start over when dead | Space | Start |
+| Next weapon | C | Select |
 | Choose a weapon | 2 to 7 | |
 | All the weapons | K | Select + Start |
 | Speed of the processor | Q | |
